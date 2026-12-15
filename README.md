@@ -33,7 +33,7 @@
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="16" />&nbsp;  I’m currently learning **TypeScript, AI integrations, DSA & Problem Solving**
 - 👯 I’m focused on **Building fast & intuitive AI-powered products**
 - 👨‍💻 All of my projects are available at  
-  🌐 **https://jubairprotfolio.netlify.app**
+  🌐 **https://dev-jubair.vercel.app**
 - 📫 Reach me at  
   ✉️ **[Email](devjubair12@gmail.com)** and **[LinkedIn](https://www.linkedin.com/in/jubairahammed)**
 - <img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="10" />&nbsp;&nbsp; Fun Fact:  
