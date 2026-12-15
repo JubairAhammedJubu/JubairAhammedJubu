@@ -35,7 +35,7 @@
 - 👨‍💻 All of my projects are available at  
   🌐 **https://jubairprotfolio.netlify.app**
 - 📫 Reach me at  
-  ✉️ **[Email](jubairahammedjubu1112@gmail.com)** and **[LinkedIn](https://www.linkedin.com/in/jubairahammed)**
+  ✉️ **[Email](devjubair12@gmail.com)** and **[LinkedIn](https://www.linkedin.com/in/jubairahammed)**
 - <img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="10" />&nbsp;&nbsp; Fun Fact:  
   **I love learning new technologies and solving real-world problems**
 
