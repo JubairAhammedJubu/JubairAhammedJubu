@@ -12,14 +12,14 @@
   Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, My Guest... I'm 
 </h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3A86FF,100:92FE9D&height=220&section=header&text=Jubair%20Ahammed&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=45" />
+<div align="center">
+  <img width="100%" src="./banner/hero-gradient%20(1).svg" alt="Jubair Ahammed, Full-Stack MERN Developer"/>
+</div>
 
-<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="15%" />
+<!-- <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="15%" />
 
-### 🚀 CSE Student | MERN Stack Developer | Aspiring Full Stack Developer  
-### 🌱 React & Next.js Explorer | Expess & TypeScript Learner | Networking Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=00F7FF&center=true&vCenter=true&width=700&lines=Hello+there+!;Nice+to+meet+you.;Hope+you+enjoy+my+profile..." />
+### 🚀 Also CSE Student | Aspiring Machine Learning Engineer  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=00F7FF&center=true&vCenter=true&width=700&lines=Hello+there+!;Nice+to+meet+you.;Hope+you+enjoy+my+profile..." /> -->
 
 </div>
 
