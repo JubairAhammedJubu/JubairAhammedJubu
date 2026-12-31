@@ -13,7 +13,7 @@
 </h1>
 
 <div align="center">
-  <img width="100%" src="./banner/hero-gradient%20(1).svg" alt="Jubair Ahammed, Full-Stack MERN Developer"/>
+  <img width="100%" src="./banner/hero-gradient%20(2).svg" alt="Jubair Ahammed, Full-Stack MERN Developer"/>
 </div>
 
 <!-- <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="15%" />
