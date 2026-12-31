@@ -76,9 +76,9 @@ const jubair = {
 ```mermaid
 
 flowchart LR
-    A["🌐 Digital Craftsmanship<br/>MERN & Next.js"]
+    A("🌐 Digital Craftsmanship<br/>MERN & TypeScript.js")
     -->
-    B["🐍 Data-Driven Thinking<br/>Python & Analytics"]
+    B("🐍 Data-Driven Thinking<br/>Python & Analytics")
     -->
     C["⚡ Teaching Machines<br/>Machine Learning"]
     -->
