@@ -73,7 +73,7 @@ const jubair = {
 ```
 
 
-# 🗺️ My Journey Map
+# 🗺️ My Journey
 
 ```mermaid
 
@@ -166,7 +166,7 @@ flowchart LR
 # 🥲 Dev Reality
 
 <div align="center">
-  <img width="100%" src="./developer-life.gif" alt="Beyond the Code - Learn, Build, Debug and Evolve"/>
+  <img width="100%" src="./banner/gemini-svg.svg" alt="Jubair Ahammed Banner"/>
 </div>
 
 
