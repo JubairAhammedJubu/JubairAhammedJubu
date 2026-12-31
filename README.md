@@ -161,7 +161,15 @@ flowchart LR
 
 </div>
 
----
+
+
+# 🥲 Dev Reality
+
+<div align="center">
+  <img width="100%" src="./developer-life.gif" alt="Beyond the Code - Learn, Build, Debug and Evolve"/>
+</div>
+
+
 
 # 🐍 Contribution Snake
 
