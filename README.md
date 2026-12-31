@@ -71,6 +71,7 @@ const jubair = {
   currentFocus: "Becoming a Full Stack MERN Developer",
 };
 ```
+
 ## 🗺️ My Journey Map
 
 ```mermaid
