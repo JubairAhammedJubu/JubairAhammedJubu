@@ -72,7 +72,8 @@ const jubair = {
 };
 ```
 
-## 🗺️ My Journey Map
+
+# 🗺️ My Journey Map
 
 ```mermaid
 
