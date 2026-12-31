@@ -80,11 +80,11 @@ flowchart LR
     -->
     B("🐍 Data-Driven Thinking<br/>Python & Analytics")
     -->
-    C["⚡ Teaching Machines<br/>Machine Learning"]
+    C("⚡ Teaching Machines<br/>Machine Learning")
     -->
-    D["🧬 Decoding Intelligence<br/>Deep Learning"]
+    D("🧬 Decoding Intelligence<br/>Deep Learning")
     -->
-    E["🚀 Engineering Tomorrow<br/>AI-Driven Experiences"]
+    E("🚀 Engineering Tomorrow<br/>AI-Driven Experiences")
 
     style A fill:#101D35,stroke:#00C9FF,stroke-width:2px,color:#FFFFFF
     style B fill:#152A38,stroke:#92FE9D,stroke-width:2px,color:#FFFFFF
