@@ -74,11 +74,23 @@ const jubair = {
 ## 🗺️ My Journey Map
 
 ```mermaid
+
 flowchart LR
-    A["🌐 Full-stack<br/>MERN and Next.js"] --> B["🐍 Python and data<br/>learning now"]
-    B --> C["🤖 Machine learning<br/>learning now"]
-    C --> D["🧠 Deep learning<br/>exploring"]
-    D --> E["🎯 Goal<br/>AI-powered web apps"]
+    A["🌐 Digital Craftsmanship<br/>MERN & Next.js"]
+    -->
+    B["🐍 Data-Driven Thinking<br/>Python & Analytics"]
+    -->
+    C["⚡ Teaching Machines<br/>Machine Learning"]
+    -->
+    D["🧬 Decoding Intelligence<br/>Deep Learning"]
+    -->
+    E["🚀 Engineering Tomorrow<br/>AI-Driven Experiences"]
+
+    style A fill:#101D35,stroke:#00C9FF,stroke-width:2px,color:#FFFFFF
+    style B fill:#152A38,stroke:#92FE9D,stroke-width:2px,color:#FFFFFF
+    style C fill:#172A46,stroke:#00C9FF,stroke-width:2px,color:#FFFFFF
+    style D fill:#202746,stroke:#92FE9D,stroke-width:2px,color:#FFFFFF
+    style E fill:#103B45,stroke:#00C9FF,stroke-width:2px,color:#FFFFFF
 ```
 
 # 🌐 Connect With Me
