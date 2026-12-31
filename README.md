@@ -60,6 +60,9 @@ I'm a CSE student from Bangladesh 🇧🇩 building full-stack applications and 
 
 <br>
 
+
+<img align="right" vspace="160" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="150" alt="Penguin" />
+
 ```javascript
 const jubair = {
   pronouns: "he/him",
