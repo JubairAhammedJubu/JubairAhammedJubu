@@ -23,21 +23,22 @@
 
 </div>
 
----
+
 
 # 🧑‍💻 About Me
 
 <img align="right" alt="coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-- 🔭 I’m currently working on **React.js, Next.js, Express.js** for Designing clean and user-friendly UIs
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="16" />&nbsp;  I’m currently learning **TypeScript, AI integrations, DSA & Problem Solving**
+I'm a CSE student from Bangladesh 🇧🇩 building full-stack applications and exploring Machine Learning & Deep Learning to create smarter, AI-powered solutions.
+
+- 🔭 I’m currently working on **TypeScript, Next.js, AI integrations** for Designing clean & user-friendly UIs
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="16" />&nbsp;  I’m currently learning **Python, Machine Learning, Deep Learning & Web Apps**
 - 👯 I’m focused on **Building fast & intuitive AI-powered products**
 - 👨‍💻 All of my projects are available at  
   🌐 **https://dev-jubair.vercel.app**
 - 📫 Reach me at  
   ✉️ **[Email](devjubair12@gmail.com)** and **[LinkedIn](https://www.linkedin.com/in/jubairahammed)**
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="10" />&nbsp;&nbsp; Fun Fact:  
-  **I love learning new technologies and solving real-world problems**
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="10" />&nbsp;&nbsp; Fun Fact : **I love learning new technologies and solving real-world problems**
 
 <br>
 
@@ -45,7 +46,6 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500" />
 </p>
 
----
 
 # ⚙️ Languages and Tools
 
@@ -71,8 +71,15 @@ const jubair = {
   currentFocus: "Becoming a Full Stack MERN Developer",
 };
 ```
+## 🗺️ My Journey Map
 
----
+```mermaid
+flowchart LR
+    A["🌐 Full-stack<br/>MERN and Next.js"] --> B["🐍 Python and data<br/>learning now"]
+    B --> C["🤖 Machine learning<br/>learning now"]
+    C --> D["🧠 Deep learning<br/>exploring"]
+    D --> E["🎯 Goal<br/>AI-powered web apps"]
+```
 
 # 🌐 Connect With Me
 
@@ -112,7 +119,6 @@ const jubair = {
 
 </div>
 
----
 
 # 📊 GitHub Stats 
 
@@ -123,7 +129,6 @@ const jubair = {
 
 </div>
 
----
 
 # 🔥 GitHub Streak
 
@@ -133,7 +138,6 @@ const jubair = {
 
 </div>
 
----
 
 # ⚡ Activity Graph
 
